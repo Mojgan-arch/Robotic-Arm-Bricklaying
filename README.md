@@ -27,14 +27,9 @@ These are individual simulation runs, not statistical benchmarks, and the code h
 
 Four system variants (B0 = baseline without supervision, up to B3 = full system with memory) were run across nine scenarios with mock agents.
 
-| Variant | Completed without collapse or collision |
-|---|---|
-| B0 | 3/9 |
-| B1 | 5/9 |
-| B2 | 6/9 |
-| B3 | 6/9 |
+![Benchmark results for variants B0 to B3](assets/experiment_comparison.png)
 
-Supervision and correction raised completion from 3/9 to 6/9 and lowered final displacement, at the cost of longer run times. B2 and B3 performed the same, so this run does not show a benefit from memory.
+Completion without collapse or collision rose from 3/9 (B0) to 6/9 (B2, B3), and final displacement went down, at the cost of longer run times. B2 and B3 performed the same, so this run does not show a benefit from memory.
 
 ## Quick start
 
