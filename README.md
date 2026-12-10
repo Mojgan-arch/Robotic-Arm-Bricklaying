@@ -27,7 +27,7 @@ These are individual simulation runs, not statistical benchmarks, and the code h
 
 Four system variants (B0 = baseline without supervision, up to B3 = full system with memory) were run across nine scenarios with mock agents.
 
-![Benchmark results for variants B0 to B3](assets/experiment_comparison.png)
+<img src="assets/experiment_comparison.png" alt="Benchmark results for variants B0 to B3" width="600">
 
 Completion without collapse or collision rose from 3/9 (B0) to 6/9 (B2, B3), and final displacement went down, at the cost of longer run times. B2 and B3 performed the same, so this run does not show a benefit from memory.
 
